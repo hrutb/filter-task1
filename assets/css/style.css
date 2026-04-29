@@ -1,0 +1,85 @@
+*{ 
+     margin:0;
+     padding:0; 
+     box-sizing:border-box;
+} 
+
+
+
+.salmon >div{ 
+          background-color: salmon;  
+          height:200px;
+          border-radius:8px;     
+
+} 
+
+
+.greenyellow >div{ 
+      background-color:greenyellow ;
+        height:200px;
+        border-radius:8px;
+ 
+    } 
+
+.hotpink >div{ 
+       background-color: hotpink;
+       height:200px;
+       border-radius:8px;
+
+    } 
+
+
+
+
+ .sidebar{ 
+         height:100vh;
+         width:250px;
+         background-color: black;
+         top:0;
+         position:fixed;
+         z-index:2;
+         transition:all .5s ease-in-out;
+        }    
+
+.sidebarClose{ 
+            color:white; 
+            position:absolute; 
+            right:10px;
+
+       }
+
+ .sidebarOpen{ 
+           top:0;
+    }      
+
+
+  .sidebar.active{ 
+     transform: translateX(-100%);
+  }  
+     
+
+
+
+
+  .overlay{ 
+          position:fixed; 
+          height:100vh; 
+          width:100%;
+          background-color:rgb(0,0,0, .6);
+          top:0; 
+          display: none;      
+  } 
+
+  .overlay.active{ 
+           display: block; 
+          animation:fadeIn .5s ease-in-out;  
+  } 
+
+  @keyframes fadeIn{ 
+       from{ 
+         opacity: 0;
+       }
+       to{ 
+        opacity: 100%;
+       }
+  } 

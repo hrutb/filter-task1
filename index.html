@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filter-task</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+
+  <body>
+         <i class="fa-solid fa-bars fa-2x sidebarOpen" id="sidebarOpen"></i>
+       <div class="overlay" id="overlay"></div>
+        <div class="sidebar active" id="sidebar">
+         <i class="fa-solid fa-xmark  fa-2x sidebarClose" id="sidebarClose"></i>
+        </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8"> 
+           <label for="selectColor">Select Color</label>
+           <select type="text" id="selectColor" class="form-control">
+              <option value="all">All</option>
+              <option value="greenyellow">Greenyellow</option>
+              <option value="hotpink">Hotpink</option>
+              <option value="salmon">Salmon</option>
+           </select>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+         <div class="col-md-3 mb-4   all greenyellow  ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all hotpink ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all salmon ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all greenyellow ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all hotpink ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all salmon ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all greenyellow ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all hotpink">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all salmon ">
+              <div class="Box">Box</div>
+         </div>
+         <div class="col-md-3 mb-4   all  salmon">
+              <div class="Box">Box</div>
+         </div>
+      </div>
+    </div>
+
+    <script src="./assets/js/app.js"></script>
+  </body>
+</html>
